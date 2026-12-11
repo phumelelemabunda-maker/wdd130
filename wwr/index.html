@@ -6,60 +6,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Phumelele Mabunda | WDD 130</title>
-
-    <meta name="description" content="Welcome to Phumelele Mabunda's WDD 130 home page. Discover my web development journey and learn about South Africa.">
+    <meta name="description" content="Discover exciting white water rafting adventures for beginners, families, and experienced river explorers.">
 
     <meta name="author" content="Phumelele Mabunda">
 
-    <link rel="stylesheet" href="styles/styles.css">
+    <title>White Water Rafting | Home</title>
+
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
 
     <header>
+        <img src="images/logo.jpeg" alt="White Water Rafting Company Logo">
+
         <nav>
-            <a href="#">Home</a>
-            <a href="wwr">Rafting Website</a>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
     <main>
-        <h1>Phumelele Mabunda | WDD 130</h1>
 
-        <img src="images/profile.jpg" alt="Portrait of Phumelele Mabunda">
+        <!-- Hero Section -->
+        <section class="home-hero">
+            <img src="images/hero.jpeg" alt="White water rafting team enjoying an exciting river adventure">
 
-        <p>
-            Hello! My name is Phumelele Mabunda, and I am from South Africa.
-            I am currently studying web development through BYU-Pathway
-            Worldwide. I am learning HTML and CSS and developing the skills
-            to create attractive, accessible, and well-structured websites.
-        </p>
+            <h1>Experience the Adventure of White Water Rafting</h1>
+        </section>
 
-        <p>
-            I enjoy learning new things, solving problems, and improving
-            my technical skills. This website is part of my WDD 130 course
-            and represents my progress as I continue learning about
-            web development.
-        </p>
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <h2>Join Our Adventure Newsletter</h2>
+
+            <p>
+                Stay informed about our latest rafting adventures,
+                upcoming trips, and special offers.
+            </p>
+
+            <form>
+                <label for="visitor-name">Full Name:</label>
+                <input type="text" id="visitor-name" name="visitor-name" required>
+
+                <label for="visitor-email">Email Address:</label>
+                <input type="email" id="visitor-email" name="visitor-email" required>
+
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="home-cta">
+            <h2>Ready for Your Next Adventure?</h2>
+
+            <p>
+                Explore our exciting rafting trips and find
+                the perfect adventure for you.
+            </p>
+
+            <a href="trips.html" class="cta-button">
+                Explore Our Trips
+            </a>
+        </section>
+
+        <!-- Home Page Content -->
+        <section class="home-content">
+
+            <h2>Discover the Excitement of White Water Rafting</h2>
+
+            <div class="home-grid">
+
+                <article>
+                    <img src="images/adventure1.jpeg" alt="Rafting team navigating river rapids">
+
+                    <h3>Adventure for Everyone</h3>
+
+                    <p>
+                        Enjoy exciting river experiences with family
+                        and friends. Our rafting adventures offer
+                        opportunities for beginners and experienced
+                        river explorers to enjoy the outdoors.
+                    </p>
+                </article>
+
+                <article>
+                    <img src="images/adventure2.jpeg" alt="White water rafting through a scenic river">
+
+                    <h3>Experience the River</h3>
+
+                    <p>
+                        Discover beautiful river landscapes, exciting
+                        rapids, and unforgettable outdoor experiences.
+                        Our goal is to provide enjoyable adventures
+                        while encouraging teamwork and appreciation
+                        for nature.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <aside>
-        <h2>South Africa</h2>
-
-        <img src="images/south-africa.jpeg" alt="Beautiful landscape showing the natural scenery of South Africa">
-
-        <p>
-            South Africa is a beautiful and diverse country known for its
-            rich history, different cultures, and breathtaking landscapes.
-            It has 11 official languages and is home to diverse wildlife,
-            mountains, beaches, and vibrant cities such as Johannesburg
-            and Cape Town. I am proud to call South Africa home.
-        </p>
-    </aside>
-
+    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Phumelele Mabunda</p>
+        <p>&copy; 2026 White Water Rafting | Phumelele Mabunda</p>
+
+        <nav class="sociallinks">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/facebook.jpeg" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/instagram.jpeg" alt="Instagram">
+            </a>
+
+            <a href="https://www.twitter.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/twitter.jpeg" alt="Twitter">
+            </a>
+        </nav>
     </footer>
 
 </body>

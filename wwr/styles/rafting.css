@@ -1,6 +1,12 @@
-/* --------------------------------
-   ROOT VARIABLES
--------------------------------- */
+/* =========================================
+   WDD130 WHITE WATER RAFTING WEBSITE
+   W01–W06 COMPLETE STYLESHEET
+   Author: Phumelele Mabunda
+========================================= */
+
+/* =========================================
+   1. ROOT VARIABLES
+========================================= */
 
 :root {
     --primary-color: #0b7285;
@@ -14,9 +20,9 @@
     --body-font: Verdana, Geneva, sans-serif;
 }
 
-/* --------------------------------
-   UNIVERSAL RESET
--------------------------------- */
+/* =========================================
+   2. UNIVERSAL RESET
+========================================= */
 
 * {
     margin: 0;
@@ -37,15 +43,6 @@ h3 {
     font-family: var(--heading-font);
     color: var(--accent1-color);
     line-height: 1.3;
-}
-
-h1 {
-    text-align: center;
-    margin: 2rem 0;
-    font-size: 2rem;
-}
-
-h2 {
     margin-bottom: 1rem;
 }
 
@@ -54,26 +51,35 @@ p {
 }
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
-    display: block;
 }
 
 a {
     color: var(--primary-color);
 }
 
-/* --------------------------------
-   HEADER AND NAVIGATION
--------------------------------- */
+a:hover {
+    color: var(--accent1-color);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
 
 header {
     display: grid;
     grid-template-columns: 150px 1fr;
     align-items: center;
-    background-color: var(--accent1-color);
-    padding: 1rem 5%;
     gap: 2rem;
+    padding: 1rem 5%;
+    background-color: var(--accent1-color);
 }
 
 header img {
@@ -85,6 +91,7 @@ header nav {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    flex-wrap: wrap;
     gap: 2rem;
 }
 
@@ -95,339 +102,244 @@ header nav a {
     padding: 0.5rem;
 }
 
-header nav a:hover,
-header nav a:focus {
+header nav a:hover {
     color: var(--secondary-color);
     text-decoration: underline;
 }
 
-/* --------------------------------
-   MAIN CONTENT
--------------------------------- */
+/* =========================================
+   4. MAIN CONTENT
+========================================= */
 
 main {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 2rem 5%;
-}
-
-/* --------------------------------
-   CONTACT INFORMATION
--------------------------------- */
-
-.company-contact {
-    width: 100%;
-    margin-bottom: 2rem;
     padding: 2rem;
-    background-color: var(--accent2-color);
-    border-left: 6px solid var(--primary-color);
-    border-radius: 8px;
+}
+
+main > h1 {
     text-align: center;
+    margin-bottom: 2rem;
 }
 
-.company-contact h2 {
-    margin-bottom: 1rem;
-}
+/* =========================================
+   5. HOME PAGE HERO
+========================================= */
 
-.contact-info {
-    text-align: center;
-}
-
-.contact-info p {
-    margin-bottom: 0.5rem;
-}
-
-/* --------------------------------
-   MAP AND CONTACT FORM LAYOUT
--------------------------------- */
-
-.contact-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    align-items: stretch;
+.home-hero {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     margin-bottom: 3rem;
 }
 
-.company-map,
-.contact-form-section {
-    min-width: 0;
+.home-hero img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%, -50%);
     padding: 1.5rem;
+    color: var(--white-color);
+    background-color: rgba(16, 42, 67, 0.88);
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+/* =========================================
+   6. HOME PAGE NEWSLETTER
+========================================= */
+
+.newsletter-section {
+    max-width: 800px;
+    margin: 2rem auto 3rem;
+    padding: 2rem;
     background-color: var(--accent2-color);
     border-radius: 8px;
 }
 
-.company-map h2,
-.contact-form-section h2 {
+.newsletter-section h2 {
     text-align: center;
-    margin-bottom: 1rem;
 }
 
-.company-map iframe {
-    display: block;
-    width: 100%;
-    min-height: 350px;
-    border: 0;
-    border-radius: 6px;
+.newsletter-section > p {
+    text-align: center;
 }
 
-.contact-form-section p {
-    margin-bottom: 1rem;
+.newsletter-section form {
+    display: grid;
+    gap: 1rem;
 }
 
-/* --------------------------------
-   CONTACT FORM
--------------------------------- */
-
-form {
-    width: 100%;
-}
-
-.form-group {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 1rem;
-}
-
-.form-group label {
+.newsletter-section label {
     font-weight: bold;
-    margin-bottom: 0.4rem;
 }
 
-input[type="text"],
-input[type="email"],
-textarea {
+.newsletter-section input {
     width: 100%;
-    padding: 0.75rem;
+    padding: 0.8rem;
     border: 1px solid #526777;
-    border-radius: 5px;
-    font-family: var(--body-font);
-    font-size: 1rem;
-    background-color: var(--white-color);
+    border-radius: 4px;
+    font: inherit;
 }
 
-textarea {
-    resize: vertical;
-}
-
-fieldset {
-    border: 1px solid #526777;
-    border-radius: 5px;
-    padding: 1rem;
-    margin-bottom: 1rem;
-}
-
-legend {
-    font-weight: bold;
-    padding: 0 0.4rem;
-}
-
-fieldset label {
-    display: block;
-    margin: 0.5rem 0;
-}
-
-input[type="radio"],
-input[type="checkbox"] {
-    margin-right: 0.5rem;
-    accent-color: var(--primary-color);
-}
-
-.newsletter {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.4rem;
-    margin-bottom: 1.2rem;
-}
-
-.newsletter input {
-    margin-top: 0.35rem;
-}
-
-.newsletter label {
-    font-size: 0.95rem;
-}
-
-button {
-    display: block;
-    width: 100%;
-    padding: 0.9rem;
+.newsletter-section button {
+    padding: 0.9rem 1.5rem;
     border: none;
-    border-radius: 5px;
+    border-radius: 4px;
     background-color: var(--primary-color);
     color: var(--white-color);
     font-size: 1rem;
     font-weight: bold;
-    cursor: pointer;
 }
 
-button:hover,
-button:focus {
+.newsletter-section button:hover {
     background-color: var(--accent1-color);
 }
 
-/* --------------------------------
-   EMPLOYEE SECTION
--------------------------------- */
+/* =========================================
+   7. HOME PAGE CALL TO ACTION
+========================================= */
 
-.employee-section {
-    width: 100%;
-    margin: 2rem 0 3rem;
+.home-cta {
+    margin: 3rem 0;
     padding: 2rem;
-    border: 2px solid var(--primary-color);
-    border-radius: 8px;
-    text-align: center;
-}
-
-.employee-section h2 {
-    margin-bottom: 1rem;
-}
-
-.employee-section > p {
-    max-width: 750px;
-    margin: 0 auto 2rem;
-}
-
-.employee-gallery {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
-}
-
-.employee-gallery figure {
-    min-width: 0;
-    padding: 1rem;
-    background-color: var(--accent2-color);
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-}
-
-.employee-gallery img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 5px;
-    margin-bottom: 0.8rem;
-}
-
-.employee-gallery figcaption {
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-}
-
-.employee-gallery figcaption strong {
-    color: var(--accent1-color);
-}
-
-.employee-gallery figcaption span {
-    font-size: 0.9rem;
-}
-
-/* --------------------------------
-   FOOTER AND SOCIAL MEDIA
--------------------------------- */
-
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 1.5rem 5%;
     background-color: var(--accent1-color);
+    color: var(--white-color);
+    text-align: center;
+    border-radius: 8px;
+}
+
+.home-cta h2,
+.home-cta p {
     color: var(--white-color);
 }
 
-footer p {
-    margin: 0;
-}
-
-footer nav {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-}
-
-.socialmedia a {
+.home-cta a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
     text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
 }
 
-.socialmedia img {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
+.home-cta a:hover {
+    background-color: var(--white-color);
 }
 
-/* --------------------------------
-   ABOUT US PAGE - HERO
--------------------------------- */
+/* =========================================
+   8. HOME PAGE CONTENT GRID
+========================================= */
+
+.home-content {
+    margin: 3rem 0;
+}
+
+.home-content > h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.home-grid article {
+    padding: 1.5rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+}
+
+/* =========================================
+   9. ABOUT PAGE HERO
+========================================= */
 
 .hero {
     position: relative;
-    margin-bottom: 2rem;
+    margin-bottom: 3rem;
 }
 
 .hero > img {
     width: 100%;
-    height: auto;
+    height: 400px;
+    object-fit: cover;
 }
 
 .hero h1 {
     position: absolute;
-    top: 1rem;
-    left: 0;
-    width: 100%;
+    top: 15%;
+    left: 50%;
+    width: 90%;
+    transform: translateX(-50%);
     padding: 1rem;
-    background-color: rgba(16, 42, 67, 0.85);
     color: var(--white-color);
+    background-color: rgba(16, 42, 67, 0.88);
     text-align: center;
+    font-size: 2.5rem;
 }
 
 .hero article {
-    position: absolute;
-    left: 5%;
-    right: 5%;
-    bottom: 2rem;
-    padding: 1.5rem;
-    background-color: rgba(227, 250, 252, 0.95);
+    position: relative;
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: var(--accent2-color);
     border-radius: 8px;
 }
 
 .hero article img {
     float: right;
-    width: 180px;
-    margin: 0 0 1rem 1rem;
+    width: 220px;
+    height: 170px;
+    object-fit: cover;
+    margin: 0 0 1rem 1.5rem;
+    border-radius: 6px;
 }
 
-/* --------------------------------
-   ABOUT US PAGE - HISTORY
--------------------------------- */
+/* =========================================
+   10. ABOUT PAGE HISTORY
+========================================= */
 
 .history {
     margin: 3rem 0;
+    padding: 2rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
 }
 
 .history h2 {
     text-align: center;
-    margin-bottom: 1.5rem;
 }
 
-.history-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 1.5rem;
-    align-items: center;
-}
-
-.history-content img {
+.history > img {
     width: 100%;
-    height: 220px;
+    max-height: 280px;
     object-fit: cover;
+    margin: 1.5rem 0;
+    border-radius: 8px;
 }
 
-/* --------------------------------
-   ABOUT US PAGE - ADVENTURES
--------------------------------- */
+/* =========================================
+   11. ABOUT PAGE ADVENTURES
+========================================= */
 
 .adventures {
     margin: 3rem 0;
@@ -435,7 +347,7 @@ footer nav {
 
 .adventures h2 {
     text-align: center;
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
 }
 
 .adventure-gallery {
@@ -452,16 +364,328 @@ footer nav {
     width: 100%;
     height: 160px;
     object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
 }
 
 .adventure-gallery figcaption {
-    padding: 0.5rem;
+    font-weight: bold;
+    color: var(--accent1-color);
+}
+
+/* =========================================
+   12. CONTACT PAGE INFORMATION
+========================================= */
+
+.company-contact {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.company-contact h2 {
+    text-align: center;
+}
+
+.contact-info p {
+    margin-bottom: 1rem;
+}
+
+.contact-info a {
     font-weight: bold;
 }
 
-/* --------------------------------
-   RESPONSIVE DESIGN
--------------------------------- */
+/* =========================================
+   13. CONTACT PAGE MAP AND FORM LAYOUT
+========================================= */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.company-map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 6px;
+}
+
+.contact-form-section {
+    padding: 2rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.contact-form-section form {
+    display: grid;
+    gap: 1rem;
+}
+
+.contact-form-section label {
+    font-weight: bold;
+}
+
+.contact-form-section input[type="text"],
+.contact-form-section input[type="email"],
+.contact-form-section textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #526777;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.contact-form-section textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form-section fieldset {
+    padding: 1rem;
+    border: 1px solid #526777;
+    border-radius: 4px;
+}
+
+.contact-form-section fieldset label {
+    display: block;
+    margin: 0.5rem 0;
+    font-weight: normal;
+}
+
+.contact-form-section input[type="radio"],
+.contact-form-section input[type="checkbox"] {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+.contact-form-section button {
+    padding: 0.9rem;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.contact-form-section button:hover {
+    background-color: var(--accent1-color);
+}
+
+.contact-form-section .newsletter {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contact-form-section .newsletter label {
+    font-weight: normal;
+}
+
+/* =========================================
+   14. CONTACT PAGE EMPLOYEE PROFILES
+========================================= */
+
+.employee-section {
+    margin: 3rem 0;
+}
+
+.employee-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.employee-section > p {
+    text-align: center;
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.employee-gallery figure {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.employee-gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.employee-gallery figcaption strong {
+    display: block;
+    color: var(--accent1-color);
+}
+
+.employee-gallery figcaption span {
+    display: block;
+    margin-top: 0.3rem;
+}
+
+/* =========================================
+   15. TRIPS PAGE HERO
+========================================= */
+
+.trips-hero {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    background-color: var(--accent2-color);
+    text-align: center;
+    border-radius: 8px;
+}
+
+.trips-hero h1 {
+    margin-top: 0;
+}
+
+.trips-hero a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.trips-hero a:hover {
+    background-color: var(--accent1-color);
+}
+
+/* =========================================
+   16. TRIPS PAGE CARDS
+========================================= */
+
+.trip-options {
+    margin: 3rem 0;
+}
+
+.trip-options h2,
+.trip-summary h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.trip-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.trip-card {
+    min-width: 0;
+    padding: 1.2rem;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.trip-card h3 {
+    margin-bottom: 0.8rem;
+}
+
+/* =========================================
+   17. TRIPS PAGE COMPARISON TABLE
+========================================= */
+
+.trip-summary {
+    margin: 3rem 0;
+    overflow-x: auto;
+}
+
+.trip-summary table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-summary th,
+.trip-summary td {
+    padding: 1rem;
+    border: 1px solid #526777;
+    text-align: left;
+}
+
+.trip-summary th {
+    background-color: var(--accent1-color);
+    color: var(--white-color);
+}
+
+.trip-summary tr:nth-child(even) {
+    background-color: var(--accent2-color);
+}
+
+/* =========================================
+   18. FOOTER
+========================================= */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 5%;
+    background-color: var(--accent1-color);
+    color: var(--white-color);
+}
+
+footer p {
+    margin-bottom: 0;
+    color: var(--white-color);
+}
+
+footer nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer a {
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--secondary-color);
+}
+
+.socialmedia,
+.sociallinks {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.socialmedia img,
+.sociallinks img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* =========================================
+   19. TABLET RESPONSIVE DESIGN
+========================================= */
 
 @media (max-width: 800px) {
 
@@ -472,80 +696,101 @@ footer nav {
 
     header nav {
         justify-content: center;
-        flex-wrap: wrap;
         gap: 1rem;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
     }
 
     .contact-layout {
         grid-template-columns: 1fr;
     }
 
+    .adventure-gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     .employee-gallery {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .history-content {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .adventure-gallery {
+    .trip-gallery {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .hero article {
-        position: static;
-        margin-top: 1rem;
-    }
-
-    .hero h1 {
-        position: static;
-        background-color: var(--accent1-color);
-    }
-}
-
-@media (max-width: 500px) {
-
-    main {
-        padding: 1rem 4%;
-    }
-
-    h1 {
-        font-size: 1.6rem;
-    }
-
-    header nav {
-        flex-direction: column;
-        gap: 0.3rem;
-    }
-
-    .employee-gallery,
-    .history-content,
-    .adventure-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    .employee-section {
-        padding: 1rem;
-    }
-
-    .company-map,
-    .contact-form-section {
-        padding: 1rem;
-    }
-
-    .company-map iframe {
-        min-height: 280px;
-    }
-
-    .hero article img {
-        float: none;
-        width: 100%;
-        margin: 0 0 1rem;
+    .home-hero img {
+        height: 350px;
     }
 
     footer {
         flex-direction: column;
         text-align: center;
+    }
+}
+
+/* =========================================
+   20. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 1rem;
+    }
+
+    header nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .home-hero img,
+    .hero > img {
+        height: 250px;
+    }
+
+    .home-hero h1,
+    .hero h1 {
+        font-size: 1.5rem;
+        padding: 0.8rem;
+    }
+
+    .hero article img {
+        float: none;
+        width: 100%;
+        height: 200px;
+        margin: 0 0 1rem;
+    }
+
+    .adventure-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .employee-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-section,
+    .contact-form-section {
+        padding: 1rem;
+    }
+
+    .trips-hero {
+        padding: 1.2rem;
+    }
+
+    .trip-summary th,
+    .trip-summary td {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+
+    footer {
+        padding: 1rem;
     }
 
 }
